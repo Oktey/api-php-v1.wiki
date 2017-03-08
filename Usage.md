@@ -41,3 +41,6 @@ try {
     trigger_error(sprintf('Api Exception %d : %s', $e->getCode(), $e->getMessage()), E_USER_WARNING);
 }
 ```
+
+## Liste complète des urls
+La liste complète des url's et leurs options se trouve sur cette page : [[Liste des URL's|url-list]]
