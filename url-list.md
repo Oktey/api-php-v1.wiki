@@ -62,3 +62,93 @@ Retourne la liste de vos clients avec le minimum d'information
 ]
 ```
 
+## Liste de mes clients : version complète
+
+**/customers/full**
+```php
+$customers = $Api->get('/customers/full');
+```
+Retourne la même liste que la [version légère](#liste-de-mes-clients--version-légère) mais avec plus de détail concernant les domaines.
+
+**retour**
+* `$search->getCount()` : nombre de résultat
+* `$search->getData()` : un tableau des résultats contenant, en plus des infos de la version légère, les données suivantes
+```php
+'domains' => [
+    0 => [
+        'id' => 1234,
+        'title' => 'client.fr',
+        'mailin' => [
+            'servers' => [
+                0 => [
+                    'name' => 'd48',
+                    'fqdn' => 'd48.altospam.com',
+                    'priority' => 10,
+                ],
+                1 => [
+                    'name' => 'u26',
+                    'fqdn' => 'u26.altospam.net',
+                    'priority' => 50,
+                ],
+            ],
+            'dests' => [
+                'servers' => [
+                    0 => [
+                        'port' => 25,
+                        'fqdn' => 'mail1.reseller.com',
+                        'ip' => [
+                            'type' => 'A',
+                            'ipv4' => '10.0.1.78',
+                        ],
+                        'email_filter' => 0,
+                    ],
+                    1 => [
+                        'port' => 25,
+                        'fqdn' => 'mail2.reseller.com',
+                        'ip' => [
+                            'type' => 'A',
+                            'ipv4' => '10.0.1.79',
+                        ],
+                        'email_filter' => 0,
+                    ],
+                ],
+                'randomize' => false,
+                'byname' => false,
+            ],
+            'retention_status' => false,
+        ],
+    
+        'mailout' => [
+            'servers' => [
+                0 => [
+                    'name' => 'z07',
+                    'fqdn' => 'z07.altospam.com',
+                    'ip' => [
+                        'type' => 'A',
+                        'ipv4' => '163.172.6.78',
+                    ],
+                ],
+                1 => [
+                    'name' => 'z04',
+                    'fqdn' => 'z04.altospam.com',
+                    'ip' => [
+                        'type' => 'A',
+                        'ipv4' => '94.23.232.82',
+                    ],
+                ],
+            ],
+            'from' => [
+                'ips' => [
+                    0 => [
+                        'ipv4' => '10.0.1.78',
+                    ],
+                    1 => [
+                        'ipv4' => '10.0.1.79',
+                    ],
+                ],
+            'retention_status' => false,
+            ],
+        ],
+    ],
+],
+```
