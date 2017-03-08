@@ -1,0 +1,43 @@
+# Exemple d'usage
+
+Voici un fichier d'exemple permettant d'afficher la liste de vos clients
+
+Vous trouverez vos identifiants sur votre interface revendeur : https://www.altospam.eu/rev/revendeur/settings.php
+
+'apiId' et 'apiSecret' sont à remplacer par ces identifiants. 
+
+
+```php
+<?php
+namespace App;
+
+// Utiliser l'autoloader composer
+require __DIR__ . '/vendor/autoload.php';
+
+use Oktey\Api\Client;
+use Exception;
+
+// Afficher les erreurs en mode développement
+ini_set('display_errors', 1); ini_set('html_errors', 1);
+
+// Création de l'objet API
+$Api = new Client('apiId', 'apiSecret');
+
+try {
+    // Requête sur l'api
+    $response = $Api->get('/customers/lite');
+
+    if ($response->success()) {
+        // Récupération des données
+        $customers = $response->getData();
+
+        // affichage ;)
+        var_dump($customers);
+    } else {
+        trigger_error(sprintf('Error %d : %s', $response->getStatus(), $response->getMessageError()), E_USER_WARNING);
+    }
+} catch(Exception $e) {
+    // Oops !!!
+    trigger_error(sprintf('Api Exception %d : %s', $e->getCode(), $e->getMessage()), E_USER_WARNING);
+}
+```
