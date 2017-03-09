@@ -339,11 +339,9 @@ $arguments = [
     'contact_name' => "Nom du contact", // * Nom du contact
     'contact_email' => "email@client.fr", // * Email du contact
     'contact_phone' => "01.23.45.67.89", // téléphone de contact
-    'address1' => "10 rue de la liberté", // Adresses (une ligne)
-    'address2' => "BP 123, CEDEX 9", // Complément d'adresse (une ligne)
-    'postcode' => "12345", // Code postal
-    'locality' => "Commune", // Commune
-    'country' => "France", // Pays format textuel
+    'address_text' => "10 rue de la liberté
+BP 123
+12345 Commune CEDEX 9", // Adresse complète
     'infos' => "Texte libre d'information",  // Note revendeur
     'tva_number' => "FR760123456789", // Numéro TVA Intracommunautaire
 ];
