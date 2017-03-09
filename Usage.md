@@ -1,4 +1,19 @@
-# Exemple d'usage
+# Utilisation de l'API Oktey
+
+## Fonctionnalités
+L'API permet à un revendeur de réaliser les opérations suivantes :
+
+**en lecture**
+* [[recherche d'un client|url-list#rechercher-un-client]]
+* [[liste des clients|url-list#liste-de-mes-clients]]
+* [[détail d'un client|url-list#détail-dun-client]]
+ 
+**en écriture**
+* création d'un client
+* création d'une commande (test ou non)
+* création d'un domaine pour un client
+
+## Exemple
 
 Voici un fichier d'exemple permettant d'afficher la liste de vos clients
 
