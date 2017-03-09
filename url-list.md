@@ -339,7 +339,7 @@ $arguments = [
     'contact_name' => "Nom du contact", // * Nom du contact
     'contact_email' => "email@client.fr", // * Email du contact
     'contact_phone' => "01.23.45.67.89", // téléphone de contact
-    'address_text' => "10 rue de la liberté
+    'address' => "10 rue de la liberté
 BP 123
 12345 Commune CEDEX 9", // Adresse complète
     'infos' => "Texte libre d'information",  // Note revendeur
