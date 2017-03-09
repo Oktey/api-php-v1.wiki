@@ -322,3 +322,35 @@ Détail complet d'un client avec
     ],
 ]
 ```
+
+## Créer un compte client
+
+**/customer/create**
+```php
+$response = $Api->post('/customer/create', $arguments = [] );
+```
+Création d'un compte client
+
+**arguments de création**
+Les lignes avec **\*** sont obligatoires
+```php
+$arguments = [ 
+    'title' => "Nom du client", // * Nom du client
+    'contact_name' => "Nom du contact", // * Nom du contact
+    'contact_email' => "email@client.fr", // * Email du contact
+    'contact_phone' => "01.23.45.67.89", // téléphone de contact
+    'address_text' => "10 rue de la liberté
+12345 Commune", // adresse au format texte
+    'postcode' => "12345", // Code postal
+    'locality' => "Commune", // Commune
+    'country' => "France", // Pays format textuel
+    'infos' => "Texte libre d'information",  // Note revendeur
+    'tva_number' => "FR760123456789", // Numéro TVA Intracommunautaire
+];
+```
+**retour**
+* `$response->getData()` : un tableau contenant l'identifiant du client créé
+```php
+var_dump($response->getData());
+// [ 'id' => 12345 ]
+```
