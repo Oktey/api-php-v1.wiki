@@ -339,8 +339,8 @@ $arguments = [
     'contact_name' => "Nom du contact", // * Nom du contact
     'contact_email' => "email@client.fr", // * Email du contact
     'contact_phone' => "01.23.45.67.89", // téléphone de contact
-    'address_text' => "10 rue de la liberté
-12345 Commune", // adresse au format texte
+    'address1' => "10 rue de la liberté", // Adresses (une ligne)
+    'address2' => "BP 123, CEDEX 9", // Complément d'adresse (une ligne)
     'postcode' => "12345", // Code postal
     'locality' => "Commune", // Commune
     'country' => "France", // Pays format textuel
