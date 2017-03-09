@@ -9,7 +9,7 @@ L'API permet à un revendeur de réaliser les opérations suivantes :
 * [[détail d'un client|url-list#détail-dun-client]]
  
 **en écriture**
-* création d'un client
+* [[création d'un client|url-list#créer-un-compte-client]]
 * création d'une commande (test ou non)
 * création d'un domaine pour un client
 
