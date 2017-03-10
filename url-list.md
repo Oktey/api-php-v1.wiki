@@ -353,6 +353,8 @@ var_dump($response->getData());
 // [ 'id' => 12345 ]
 ```
 
+## Créer une commande de test
+
 **/order/create**
 ```php
 $response = $Api->post('/order/create', $arguments = [] );
