@@ -352,3 +352,25 @@ BP 123
 var_dump($response->getData());
 // [ 'id' => 12345 ]
 ```
+
+**/order/create**
+```php
+$response = $Api->post('/order/create', $arguments = [] );
+```
+Création d'une commande de test. Uniquement les commandes de tests sont disponible via l'API pour le moment.
+
+**arguments de création**
+Les lignes avec **\*** sont obligatoires
+```php
+$arguments = [ 
+    'customer_id' => 1, // * Id du client
+    'period' => "test", // * Durée du contrat. Uniquement 'test'
+    'mailin' => true, // Service Altospam
+    'mailout' => false, // Service Mailout
+    'pop' => false, // Service aMailOr
+    'contract_domains' => 1, // * Nombre de domaine
+    'contract_mailboxes' => 5, // * Nombre d'adresse
+];
+```
+**retour**
+* `$response->getStatus()` : 200 pour ok, 410 pour une erreur dans la commande
