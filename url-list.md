@@ -376,3 +376,38 @@ $arguments = [
 ```
 **retour**
 * `$response->getStatus()` : 200 pour ok, 410 pour une erreur dans la commande
+
+## Créer un domaine
+
+**/domain/create**
+```php
+$response = $Api->post('/domain/create', $arguments = [] );
+```
+Création d'un domaine pour un client
+
+**arguments de création**
+Les lignes avec **\*** sont obligatoires
+```php
+$arguments = [ 
+    'customer_id' => 7695, // * Id du client
+    'title' => 'client.fr', // * Nom du domaine
+    // Infos Altospam : * requis si service mailin sur le client
+    'mailin' => [
+        // * Serveurs de messagerie du clients
+        'dest' => ['servers' => ['mail2.appliwave.com']],
+        // envoi aléatoirement les emails sur l'un ou l'autre des serveurs de messageries
+        'randomize' => false, 
+    ],
+    // Infos MailOut
+    'mailout' => [
+        // Liste des IP autorisées à envoyer des emails à notre relais MailOut
+        'from' => ['ips' => ['1.2.3.5']],
+    ],
+];
+```
+**retour**
+* `$response->getStatus()` : 200 pour ok, 410 pour une erreur dans la création
+```php
+var_dump($response->getData());
+// [ 'id' => 12345 ] id = Id du nouveau Domaine
+```
