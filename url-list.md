@@ -394,7 +394,7 @@ $arguments = [
     // Infos Altospam : * requis si service mailin sur le client
     'mailin' => [
         // * Serveurs de messagerie du clients
-        'dest' => ['servers' => ['mail2.appliwave.com']],
+        'dest' => ['servers' => ['mail.client.fr']],
         // envoi aléatoirement les emails sur l'un ou l'autre des serveurs de messageries
         'randomize' => false, 
     ],
