@@ -10,8 +10,8 @@ L'API permet à un revendeur de réaliser les opérations suivantes :
  
 **en écriture**
 * [[création d'un client|url-list#créer-un-compte-client]]
-* création d'une commande (test ou non)
-* création d'un domaine pour un client
+* [[création d'une commande de test|url-list#créer-une-commande-de-test]]
+* [[création d'un domaine|url-list#créer-un-domaine]]
 
 ## Exemple
 
