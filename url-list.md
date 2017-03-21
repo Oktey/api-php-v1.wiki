@@ -1,5 +1,14 @@
 # Liste des requêtes disponibles
 
+## Sommaire
+* [[recherche d'un client|url-list#rechercher-un-client]]
+* [[liste des clients|url-list#liste-de-mes-clients]]
+* [[détail d'un client|url-list#détail-dun-client]]
+* [[création d'un client|url-list#créer-un-compte-client]]
+* [[création d'une commande de test|url-list#créer-une-commande-de-test]]
+* [[création d'un domaine|url-list#créer-un-domaine]]
+
+
 ## Rechercher un client
 
 **/customers/search**
